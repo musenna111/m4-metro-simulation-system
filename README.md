@@ -191,7 +191,7 @@ M4-Metro-Operasyon-Merkezi
 
 ## Geliştirici
 
-Muhammet Ali Furkan Karamert
+Müsenna Özbek
 
 Mersin Üniversitesi
 Bilişim Sistemleri ve Teknolojileri Bölümü
